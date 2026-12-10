@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_black">#FF050505</color>
+    <style name="Theme.SHUBXFOCUS" parent="android:Theme.Material.NoActionBar" />
+    <style name="Theme.SHUBXFOCUS.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/brand_black</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+        <item name="postSplashScreenTheme">@style/Theme.SHUBXFOCUS</item>
+    </style>
+</resources>
